@@ -1,0 +1,35 @@
+// plasma.metalfx — Apple MetalFX temporal upscaling for the engine's upscaler framework.
+//
+// The AUTHORED manifest, kept in source next to the plugin. Component hashes and sizes are NOT
+// here: the packaging step computes those and emits them into the published manifest.
+//
+// Field reference and validation rules: Docs/PluginPackageManagerPlan.html §05.
+
+PackageInfo
+{
+	string %Id{"plasma.metalfx"}
+	string %Version{"1.0.0"}
+	string %Publisher{"PlasmaTechnology"}
+	string %License{"MIT"}
+	string %Homepage{"https://plasmagameengine.com"}
+
+	string %MinEngineVersion{"0.12.1"}
+	string %MaxEngineVersion{""}
+	string %AbiTag{"macosarm64-clang17-0.12.1-abi7-dev"}
+
+	string %DisplayName{"Apple MetalFX"}
+	string %Category{"Rendering"}
+	string %Description{"Adds Apple MetalFX temporal scaling as an upscaler (Rendering.Upscaler = MetalFX) on the Metal backend. MetalFX is part of macOS; the package carries no third-party code. Can be installed alongside the other upscaler packages; the game settings choose between them."}
+	string %Icon{"Branding/MetalFXIcon.png"}
+	string %Banner{"Branding/MetalFXBanner.png"}
+
+	string %EditorPlugins{}
+	string %EditorEnginePlugins{}
+	string %RuntimePlugins{"plMetalFXPlugin"}
+	string %PackageDependencies{}
+
+	Component { string %Name{"manifest"} string %Platform{"any"} }
+	Component { string %Name{"runtime-macos64"} string %Platform{"macos64"} }
+	Component { string %Name{"icon"} string %Platform{"any"} }
+	Component { string %Name{"banner"} string %Platform{"any"} }
+}

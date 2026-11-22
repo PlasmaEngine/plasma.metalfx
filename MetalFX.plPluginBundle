@@ -1,0 +1,21 @@
+// for a description of the options see:
+// https://plengine.net/pages/docs/editor/editor-plugins.html
+
+PluginInfo
+{
+	string %DisplayName{"Apple MetalFX"}
+	string %Category{"Rendering"}
+	string %MinEngineVersion{"0.12.1"}
+	string %MaxEngineVersion{""}
+	string %Icon{"MetalFXIcon.png"}
+	string %Banner{"MetalFXBanner.png"}
+	string %Description{"Apple MetalFX temporal scaling (Rendering.Upscaler = MetalFX) on the Metal backend."}
+	string %EditorPlugins{}
+	string %EditorEnginePlugins{}
+	string %RuntimePlugins{"plMetalFXPlugin"}
+	string %PackageDependencies{}
+	string %RequiredPlugins{}
+	string %ExclusiveFeatures{}
+	string %EnabledInTemplates{}
+	string %PlasmaBuildTargetName{"MetalFXPlugin"}
+}
