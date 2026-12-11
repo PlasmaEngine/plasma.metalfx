@@ -5,7 +5,7 @@ PluginInfo
 {
 	string %DisplayName{"Apple MetalFX"}
 	string %Category{"Rendering"}
-	string %MinEngineVersion{"0.12.1"}
+	string %MinEngineVersion{"0.13.0"}
 	string %MaxEngineVersion{""}
 	string %Icon{"MetalFXIcon.png"}
 	string %Banner{"MetalFXBanner.png"}

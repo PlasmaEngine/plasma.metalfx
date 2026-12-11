@@ -13,9 +13,9 @@ PackageInfo
 	string %License{"MIT"}
 	string %Homepage{"https://plasmagameengine.com"}
 
-	string %MinEngineVersion{"0.12.1"}
+	string %MinEngineVersion{"0.13.0"}
 	string %MaxEngineVersion{""}
-	string %AbiTag{"macosarm64-clang17-0.12.1-abi7-dev"}
+	string %AbiTag{"macosarm64-clang17-0.13.0-abi7-dev"}
 
 	string %DisplayName{"Apple MetalFX"}
 	string %Category{"Rendering"}
